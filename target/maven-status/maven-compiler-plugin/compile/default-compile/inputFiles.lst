@@ -1,0 +1,15 @@
+/workspaces/message-queue/src/main/java/com/example/kafkatest/application/service/TaskProcessorUseCase.java
+/workspaces/message-queue/src/main/java/com/example/kafkatest/infrastructure/kafka/KafkaConsumerAdapter.java
+/workspaces/message-queue/src/main/java/com/example/kafkatest/infrastructure/handler/SleepTaskHandler.java
+/workspaces/message-queue/src/main/java/com/example/kafkatest/KafkaTestApplication.java
+/workspaces/message-queue/src/main/java/com/example/kafkatest/application/consumer/ConsumerUseCase.java
+/workspaces/message-queue/src/main/java/com/example/kafkatest/infrastructure/kafka/KafkaProducerAdapter.java
+/workspaces/message-queue/src/main/java/com/example/kafkatest/domain/MessageConsumer.java
+/workspaces/message-queue/src/main/java/com/example/kafkatest/domain/TaskHandler.java
+/workspaces/message-queue/src/main/java/com/example/kafkatest/domain/Message.java
+/workspaces/message-queue/src/main/java/com/example/kafkatest/ConsumerApp.java
+/workspaces/message-queue/src/main/java/com/example/kafkatest/ProducerApp.java
+/workspaces/message-queue/src/main/java/com/example/kafkatest/application/producer/ProducerUseCase.java
+/workspaces/message-queue/src/main/java/com/example/kafkatest/domain/MessageProducer.java
+/workspaces/message-queue/src/main/java/com/example/kafkatest/TaskProcessorService.java
+/workspaces/message-queue/src/main/java/com/example/kafkatest/config/ApplicationFactory.java

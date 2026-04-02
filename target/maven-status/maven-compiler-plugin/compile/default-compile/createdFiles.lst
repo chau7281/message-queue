@@ -1,0 +1,15 @@
+com/example/kafkatest/ConsumerApp.class
+com/example/kafkatest/ProducerApp.class
+com/example/kafkatest/infrastructure/kafka/KafkaConsumerAdapter.class
+com/example/kafkatest/application/producer/ProducerUseCase.class
+com/example/kafkatest/TaskProcessorService.class
+com/example/kafkatest/domain/MessageConsumer.class
+com/example/kafkatest/domain/Message.class
+com/example/kafkatest/infrastructure/kafka/KafkaProducerAdapter.class
+com/example/kafkatest/infrastructure/handler/SleepTaskHandler.class
+com/example/kafkatest/domain/TaskHandler.class
+com/example/kafkatest/KafkaTestApplication.class
+com/example/kafkatest/config/ApplicationFactory.class
+com/example/kafkatest/domain/MessageProducer.class
+com/example/kafkatest/application/consumer/ConsumerUseCase.class
+com/example/kafkatest/application/service/TaskProcessorUseCase.class
